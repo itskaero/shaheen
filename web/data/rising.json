@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-11-28T07:40:10Z",
+  "captured_at": "2026-11-28T19:56:50Z",
   "source": "/pakistan/rising?days=7&limit=10",
   "data": [
     {
@@ -17,17 +17,17 @@
       "is_claimed": true
     },
     {
+      "brawlhalla_id": 10285200,
+      "player_name": "JUN",
+      "rating": 1773,
+      "rating_gain": 37,
+      "is_claimed": false
+    },
+    {
       "brawlhalla_id": 102618812,
       "player_name": "ASTA",
       "rating": 1658,
       "rating_gain": 18,
-      "is_claimed": false
-    },
-    {
-      "brawlhalla_id": 126888165,
-      "player_name": "DE_z4k",
-      "rating": 1699,
-      "rating_gain": 9,
       "is_claimed": false
     }
   ]
