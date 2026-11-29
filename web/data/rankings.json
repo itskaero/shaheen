@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-11-29T07:17:26Z",
+  "captured_at": "2026-11-29T20:27:08Z",
   "source": "/rankings/pakistan",
   "data": {
     "season": 42,
@@ -89,7 +89,7 @@
         "peak_rating_2v2": 1695,
         "tier_2v2": "Platinum 0",
         "partner_2v2": null,
-        "trend": -39,
+        "trend": -24,
         "main_legend": "mordex",
         "city": null,
         "city_label": null
@@ -141,7 +141,7 @@
         "peak_rating_2v2": 1073,
         "tier_2v2": "Bronze 4",
         "partner_2v2": "x11dave",
-        "trend": 38,
+        "trend": 2,
         "main_legend": "koji",
         "city": "bahawalpur",
         "city_label": "Bahawalpur"
@@ -286,18 +286,18 @@
         "is_claimed": false,
         "is_verified": false,
         "region": "ME",
-        "rating": 1704,
+        "rating": 1663,
         "peak_rating": 1753,
-        "tier": "Platinum 1",
-        "wins": 99,
-        "games": 189,
+        "tier": "Platinum 0",
+        "wins": 101,
+        "games": 196,
         "global_rank": null,
         "region_rank": null,
         "rating_2v2": 998,
         "peak_rating_2v2": 998,
         "tier_2v2": "Bronze 3",
         "partner_2v2": "ð.ðã",
-        "trend": 14,
+        "trend": -27,
         "main_legend": "mirage",
         "city": null,
         "city_label": null
@@ -323,7 +323,7 @@
         "peak_rating_2v2": 1504,
         "tier_2v2": "Gold 1",
         "partner_2v2": "DeviL",
-        "trend": 18,
+        "trend": 0,
         "main_legend": "tezca",
         "city": null,
         "city_label": null
@@ -557,7 +557,7 @@
         "peak_rating_2v2": 1316,
         "tier_2v2": "Silver 3",
         "partner_2v2": "IbrahimG4aming_",
-        "trend": 0,
+        "trend": -6,
         "main_legend": "orion",
         "city": null,
         "city_label": null

@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-11-29T07:17:26Z",
+  "captured_at": "2026-11-29T20:27:08Z",
   "source": "/legends/meta?limit=10",
   "data": [
     {
@@ -11,7 +11,7 @@
     {
       "legend_name_key": "nix",
       "player_count": 82,
-      "total_games": 47475,
+      "total_games": 47479,
       "win_rate": 52.9
     },
     {
@@ -35,7 +35,7 @@
     {
       "legend_name_key": "teros",
       "player_count": 78,
-      "total_games": 24794,
+      "total_games": 24795,
       "win_rate": 57.3
     },
     {
@@ -53,13 +53,13 @@
     {
       "legend_name_key": "mirage",
       "player_count": 84,
-      "total_games": 21847,
+      "total_games": 21848,
       "win_rate": 51.8
     },
     {
       "legend_name_key": "koji",
       "player_count": 82,
-      "total_games": 21650,
+      "total_games": 21651,
       "win_rate": 50.2
     }
   ]

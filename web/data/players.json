@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-11-29T07:17:26Z",
+  "captured_at": "2026-11-29T20:27:08Z",
   "source": "/players",
   "data": [
     {
@@ -204,9 +204,9 @@
       "is_verified": false,
       "on_pakistan_board": true,
       "region": "ME",
-      "rating": 1704,
+      "rating": 1663,
       "peak_rating": 1753,
-      "tier": "Platinum 1",
+      "tier": "Platinum 0",
       "main_legend": "mirage",
       "city": null,
       "city_label": null

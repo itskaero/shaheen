@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-11-29T07:17:26Z",
+  "captured_at": "2026-11-29T20:27:08Z",
   "source": "/pakistan/leaderboard?limit=150",
   "data": [
     {
@@ -106,9 +106,9 @@
       "brawlhalla_id": 126888165,
       "player_name": "DE_z4k",
       "region": "ME",
-      "rating": 1704,
+      "rating": 1663,
       "peak_rating": 1753,
-      "tier": "Platinum 1",
+      "tier": "Platinum 0",
       "is_clan_member": false,
       "is_claimed": false
     },
