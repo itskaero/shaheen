@@ -1,35 +1,35 @@
 {
-  "captured_at": "2026-11-28T19:56:50Z",
+  "captured_at": "2026-11-29T07:17:26Z",
   "source": "/legends/meta?limit=10",
   "data": [
     {
       "legend_name_key": "mordex",
       "player_count": 85,
-      "total_games": 81016,
+      "total_games": 81034,
       "win_rate": 53.2
     },
     {
       "legend_name_key": "nix",
       "player_count": 82,
-      "total_games": 47462,
+      "total_games": 47475,
       "win_rate": 52.9
     },
     {
       "legend_name_key": "tezca",
       "player_count": 81,
-      "total_games": 38555,
+      "total_games": 38556,
       "win_rate": 52.0
     },
     {
       "legend_name_key": "orion",
       "player_count": 84,
-      "total_games": 30632,
+      "total_games": 30633,
       "win_rate": 52.5
     },
     {
       "legend_name_key": "wu shang",
       "player_count": 84,
-      "total_games": 25464,
+      "total_games": 25489,
       "win_rate": 53.3
     },
     {
@@ -41,19 +41,19 @@
     {
       "legend_name_key": "artemis",
       "player_count": 84,
-      "total_games": 24629,
+      "total_games": 24634,
       "win_rate": 52.2
     },
     {
       "legend_name_key": "cassidy",
       "player_count": 82,
-      "total_games": 22140,
+      "total_games": 22155,
       "win_rate": 55.1
     },
     {
       "legend_name_key": "mirage",
       "player_count": 84,
-      "total_games": 21844,
+      "total_games": 21847,
       "win_rate": 51.8
     },
     {
