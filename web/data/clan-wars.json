@@ -1,10 +1,10 @@
 {
-  "captured_at": "2026-11-29T07:17:26Z",
+  "captured_at": "2026-11-30T08:08:15Z",
   "source": "/clan-wars",
   "data": {
     "season": 42,
-    "week_start": "2026-11-23",
-    "ends_at": "2026-11-29T19:00:00Z",
+    "week_start": "2026-11-30",
+    "ends_at": "2026-12-06T19:00:00Z",
     "win_points": 10,
     "top_n": 5,
     "standings": [
@@ -15,74 +15,13 @@
         "logo": "delight-esports",
         "accent": "#e9c46a",
         "place": 1,
-        "points": 589,
+        "points": 227,
         "scorers": [
           {
             "brawlhalla_id": 126888165,
             "player_name": "DE_z4k",
             "slug": "de-z4k-126888165",
-            "points": 224
-          },
-          {
-            "brawlhalla_id": 1739958,
-            "player_name": "scoooot!!!",
-            "slug": "scoooot-1739958",
-            "points": 195
-          },
-          {
-            "brawlhalla_id": 65526716,
-            "player_name": "Orion",
-            "slug": "orion-65526716",
-            "points": 170
-          }
-        ],
-        "ineligible": [
-          {
-            "brawlhalla_id": 10285200,
-            "player_name": "JUN",
-            "slug": "jun-10285200",
-            "points": 47
-          },
-          {
-            "brawlhalla_id": 102618812,
-            "player_name": "ASTA",
-            "slug": "asta-102618812",
-            "points": 58
-          }
-        ]
-      },
-      {
-        "slug": "sigma-grinders",
-        "name": "Sigma Grinders",
-        "tag": "SG",
-        "logo": "sigma-grinders",
-        "accent": "#8b3dff",
-        "place": 2,
-        "points": 447,
-        "scorers": [
-          {
-            "brawlhalla_id": 113753082,
-            "player_name": "arman0mobile",
-            "slug": "arman0mobile-113753082",
-            "points": 197
-          },
-          {
-            "brawlhalla_id": 56008741,
-            "player_name": "arman",
-            "slug": "arman-56008741",
-            "points": 120
-          },
-          {
-            "brawlhalla_id": 8488940,
-            "player_name": "Yeetnt",
-            "slug": "yeetnt-8488940",
-            "points": 70
-          },
-          {
-            "brawlhalla_id": 62360025,
-            "player_name": "DC | Zaid",
-            "slug": "dc-zaid-62360025",
-            "points": 60
+            "points": 227
           }
         ],
         "ineligible": []
@@ -93,7 +32,7 @@
         "tag": "MONKE",
         "logo": "clan-monke",
         "accent": "#e8b923",
-        "place": 3,
+        "place": 2,
         "points": 0,
         "scorers": [],
         "ineligible": []
@@ -104,7 +43,7 @@
         "tag": "RW",
         "logo": "revenant-wolf",
         "accent": "#e3122d",
-        "place": 4,
+        "place": 3,
         "points": 0,
         "scorers": [],
         "ineligible": []
@@ -115,6 +54,17 @@
         "tag": "SHN",
         "logo": "shaheen",
         "accent": "#3df26e",
+        "place": 4,
+        "points": 0,
+        "scorers": [],
+        "ineligible": []
+      },
+      {
+        "slug": "sigma-grinders",
+        "name": "Sigma Grinders",
+        "tag": "SG",
+        "logo": "sigma-grinders",
+        "accent": "#8b3dff",
         "place": 5,
         "points": 0,
         "scorers": [],
@@ -129,11 +79,11 @@
         "logo": "sigma-grinders",
         "accent": "#8b3dff",
         "wins": 5,
-        "points": 3576,
-        "weeks": 5,
+        "points": 4023,
+        "weeks": 6,
         "duel_wins": 4,
         "duel_draws": 0,
-        "duel_losses": 0
+        "duel_losses": 1
       },
       {
         "slug": "delight-esports",
@@ -141,10 +91,10 @@
         "tag": "DE",
         "logo": "delight-esports",
         "accent": "#e9c46a",
-        "wins": 0,
-        "points": 1854,
-        "weeks": 5,
-        "duel_wins": 3,
+        "wins": 1,
+        "points": 2449,
+        "weeks": 6,
+        "duel_wins": 4,
         "duel_draws": 0,
         "duel_losses": 1
       },
@@ -163,21 +113,21 @@
       }
     ],
     "last_winner": {
-      "slug": "sigma-grinders",
-      "name": "Sigma Grinders",
-      "tag": "SG",
-      "logo": "sigma-grinders",
-      "accent": "#8b3dff",
-      "points": 772,
-      "week_start": "2026-11-16",
+      "slug": "delight-esports",
+      "name": "Delight Esports",
+      "tag": "DE",
+      "logo": "delight-esports",
+      "accent": "#e9c46a",
+      "points": 595,
+      "week_start": "2026-11-23",
       "mvp": {
-        "brawlhalla_id": 56008741,
-        "player_name": "arman",
-        "slug": "arman-56008741",
-        "points": 572,
-        "team_slug": "sigma-grinders",
-        "team_name": "Sigma Grinders",
-        "team_tag": "SG"
+        "brawlhalla_id": 126888165,
+        "player_name": "DE_z4k",
+        "slug": "de-z4k-126888165",
+        "points": 230,
+        "team_slug": "delight-esports",
+        "team_name": "Delight Esports",
+        "team_tag": "DE"
       }
     },
     "duels": [
@@ -188,6 +138,25 @@
           "tag": "SHN",
           "logo": "shaheen",
           "accent": "#3df26e"
+        },
+        "b": {
+          "slug": "revenant-wolf",
+          "name": "Revenant Wolf",
+          "tag": "RW",
+          "logo": "revenant-wolf",
+          "accent": "#e3122d"
+        },
+        "points_a": 0,
+        "points_b": 0,
+        "leader": null
+      },
+      {
+        "a": {
+          "slug": "sigma-grinders",
+          "name": "Sigma Grinders",
+          "tag": "SG",
+          "logo": "sigma-grinders",
+          "accent": "#8b3dff"
         },
         "b": {
           "slug": "clan-monke",
@@ -202,42 +171,23 @@
       },
       {
         "a": {
-          "slug": "revenant-wolf",
-          "name": "Revenant Wolf",
-          "tag": "RW",
-          "logo": "revenant-wolf",
-          "accent": "#e3122d"
-        },
-        "b": null,
-        "points_a": 0,
-        "points_b": 0,
-        "leader": null
-      },
-      {
-        "a": {
           "slug": "delight-esports",
           "name": "Delight Esports",
           "tag": "DE",
           "logo": "delight-esports",
           "accent": "#e9c46a"
         },
-        "b": {
-          "slug": "sigma-grinders",
-          "name": "Sigma Grinders",
-          "tag": "SG",
-          "logo": "sigma-grinders",
-          "accent": "#8b3dff"
-        },
-        "points_a": 589,
-        "points_b": 447,
-        "leader": "delight-esports"
+        "b": null,
+        "points_a": 227,
+        "points_b": 0,
+        "leader": null
       }
     ],
     "mvp": {
       "brawlhalla_id": 126888165,
       "player_name": "DE_z4k",
       "slug": "de-z4k-126888165",
-      "points": 224,
+      "points": 227,
       "team_slug": "delight-esports",
       "team_name": "Delight Esports",
       "team_tag": "DE"
