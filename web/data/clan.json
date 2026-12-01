@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-11-30T08:08:15Z",
+  "captured_at": "2026-12-01T01:53:20Z",
   "source": "/clan",
   "data": {
     "name": "Shaheen",
@@ -16,7 +16,7 @@
       "starts_at": "2026-09-23T00:00:00Z",
       "ends_at": "2026-12-23T00:00:00Z"
     },
-    "discord_member_count": 75,
+    "discord_member_count": 76,
     "discord_boost_tier": 0,
     "discord_boost_count": 0
   }

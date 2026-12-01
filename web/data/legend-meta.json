@@ -1,17 +1,17 @@
 {
-  "captured_at": "2026-11-30T08:08:15Z",
+  "captured_at": "2026-12-01T01:53:20Z",
   "source": "/legends/meta?limit=10",
   "data": [
     {
       "legend_name_key": "mordex",
       "player_count": 85,
-      "total_games": 81039,
+      "total_games": 81047,
       "win_rate": 53.2
     },
     {
       "legend_name_key": "nix",
       "player_count": 82,
-      "total_games": 47496,
+      "total_games": 47500,
       "win_rate": 52.9
     },
     {
@@ -53,7 +53,7 @@
     {
       "legend_name_key": "mirage",
       "player_count": 84,
-      "total_games": 21850,
+      "total_games": 21851,
       "win_rate": 51.8
     },
     {
