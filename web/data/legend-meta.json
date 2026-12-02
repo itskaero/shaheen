@@ -1,65 +1,65 @@
 {
-  "captured_at": "2026-12-01T01:53:20Z",
+  "captured_at": "2026-12-02T02:10:24Z",
   "source": "/legends/meta?limit=10",
   "data": [
     {
       "legend_name_key": "mordex",
       "player_count": 85,
-      "total_games": 81047,
+      "total_games": 81059,
       "win_rate": 53.2
     },
     {
       "legend_name_key": "nix",
       "player_count": 82,
-      "total_games": 47500,
+      "total_games": 47512,
       "win_rate": 52.9
     },
     {
       "legend_name_key": "tezca",
       "player_count": 81,
-      "total_games": 38556,
+      "total_games": 38558,
       "win_rate": 52.0
     },
     {
       "legend_name_key": "orion",
       "player_count": 84,
-      "total_games": 30633,
+      "total_games": 30634,
       "win_rate": 52.5
     },
     {
       "legend_name_key": "wu shang",
       "player_count": 84,
-      "total_games": 25512,
+      "total_games": 25526,
       "win_rate": 53.4
     },
     {
       "legend_name_key": "teros",
       "player_count": 78,
-      "total_games": 24795,
+      "total_games": 24796,
       "win_rate": 57.3
     },
     {
       "legend_name_key": "artemis",
       "player_count": 84,
-      "total_games": 24635,
+      "total_games": 24637,
       "win_rate": 52.2
     },
     {
       "legend_name_key": "cassidy",
       "player_count": 82,
-      "total_games": 22155,
+      "total_games": 22160,
       "win_rate": 55.1
     },
     {
       "legend_name_key": "mirage",
       "player_count": 84,
-      "total_games": 21851,
+      "total_games": 21853,
       "win_rate": 51.8
     },
     {
       "legend_name_key": "koji",
       "player_count": 82,
-      "total_games": 21651,
+      "total_games": 21653,
       "win_rate": 50.2
     }
   ]

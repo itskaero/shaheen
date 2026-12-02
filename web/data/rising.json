@@ -1,12 +1,19 @@
 {
-  "captured_at": "2026-12-01T01:53:20Z",
+  "captured_at": "2026-12-02T02:10:24Z",
   "source": "/pakistan/rising?days=7&limit=10",
   "data": [
     {
       "brawlhalla_id": 60943018,
       "player_name": "Elephy",
-      "rating": 1892,
-      "rating_gain": 83,
+      "rating": 1926,
+      "rating_gain": 117,
+      "is_claimed": false
+    },
+    {
+      "brawlhalla_id": 113753082,
+      "player_name": "arman0mobile",
+      "rating": 1806,
+      "rating_gain": 81,
       "is_claimed": false
     },
     {
@@ -24,17 +31,24 @@
       "is_claimed": false
     },
     {
-      "brawlhalla_id": 113753082,
-      "player_name": "arman0mobile",
-      "rating": 1761,
-      "rating_gain": 36,
-      "is_claimed": false
-    },
-    {
       "brawlhalla_id": 65526716,
       "player_name": "Orion",
       "rating": 1641,
       "rating_gain": 33,
+      "is_claimed": false
+    },
+    {
+      "brawlhalla_id": 126888165,
+      "player_name": "DE_z4k",
+      "rating": 1752,
+      "rating_gain": 28,
+      "is_claimed": false
+    },
+    {
+      "brawlhalla_id": 115697497,
+      "player_name": "Kirito",
+      "rating": 1602,
+      "rating_gain": 22,
       "is_claimed": false
     },
     {
